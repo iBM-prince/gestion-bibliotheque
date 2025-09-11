@@ -1,11 +1,6 @@
 <?php include 'views/layout/header.php'; ?>
 <!-- page de connexion -->
-<div class="row justify-content-center" 
-       style="background-image: url('public/images/photo2.jpeg'); 
-            background-size: cover; 
-            background-position: center; 
-            min-height: 100vh;
-        ">
+<div class="row justify-content-center">
     
     <div class="col-md-6">
         <div class="card">
